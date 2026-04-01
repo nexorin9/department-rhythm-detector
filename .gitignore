@@ -1,0 +1,48 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+
+# Linting
+.mypy_cache/
+.ruff_cache/
+*.ruff
+
+# Logs
+logs/
+*.log
+
+# Data (keep sample)
+data/sample_his_log.csv
+data/*.csv
+
+# Templates (keep structure)
+templates/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Round metadata (never publish)
+score.json
+progress.txt
